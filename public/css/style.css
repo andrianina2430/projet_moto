@@ -1,0 +1,31 @@
+:root{--bg:#f6f7f9;--fg:#1d2330;--accent:#c2410c;--line:#dfe3ea;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg)}
+header{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;background:var(--fg);color:#fff;padding:.7rem 1.2rem}
+.logo{color:#fff;font-weight:700;text-decoration:none}
+nav{display:flex;gap:1rem;flex-wrap:wrap}
+nav details{position:relative}
+nav summary{cursor:pointer;padding:.2rem .5rem;border-radius:4px;list-style:none}
+nav summary:hover{background:#ffffff22}
+nav details[open]>a{display:block}
+nav details>a{position:relative;background:#2b3345;color:#fff;text-decoration:none;padding:.35rem .8rem;min-width:11rem}
+nav details>a:hover{background:var(--accent)}
+nav details[open]{z-index:5}
+main{max-width:1100px;margin:1.5rem auto;padding:0 1rem}
+h1{font-size:1.5rem;margin:0 0 1rem}h2{font-size:1.15rem;margin-top:2rem}h3{font-size:1rem}
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%}
+th,td{padding:.45rem .7rem;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{background:#eef0f4;font-weight:600}td.num{text-align:right}
+tbody tr:hover{background:#fff7ed}
+.form{display:grid;gap:.8rem;max-width:520px;background:var(--card);padding:1rem;border:1px solid var(--line);border-radius:6px}
+.form label,.inline label{display:grid;gap:.2rem;font-weight:600}
+input,select{padding:.45rem;border:1px solid #b9c0cc;border-radius:4px;font:inherit}
+.inline{display:flex;gap:.8rem;align-items:end;flex-wrap:wrap;margin-bottom:1rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;padding:.5rem 1rem;border-radius:4px;cursor:pointer;text-decoration:none;font:inherit}
+.hint{color:#5b6576;font-size:.9rem}.vide{color:#5b6576}
+.alert{padding:.6rem .9rem;border-radius:4px;margin-bottom:1rem}.alert ul{margin:0;padding-left:1.1rem}
+.alert-err{background:#fee2e2;border:1px solid #fca5a5}.alert-ok{background:#dcfce7;border:1px solid #86efac}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem}
+.card{display:grid;gap:.2rem;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1rem;color:inherit;text-decoration:none}
+.card:hover{border-color:var(--accent)}.card span{color:#5b6576;font-size:.9rem}
