@@ -5,7 +5,6 @@ use Flight;
 
 abstract class BaseController
 {
-    /** Rend une vue dans le layout commun. */
     protected function page(string $view, string $title, array $data = []): void
     {
         Flight::render($view, $data, 'content');

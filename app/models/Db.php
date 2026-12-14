@@ -4,7 +4,6 @@ namespace App\Models;
 use DBConnect;
 use PDO;
 
-/** Petits utilitaires PDO partagés par les modèles. */
 class Db
 {
     public static function pdo(): PDO
